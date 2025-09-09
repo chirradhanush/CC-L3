@@ -8,7 +8,7 @@
 - `compose.yaml` — Docker Compose configuration (web + redis)
 - `requirements.txt` — Application dependencies
 - `README.md` — Execution steps and learnings
-- `report.pdf` — One-page report with screenshots (added after generation)
+- `DOCUMENT.docx` — One-page report with screenshots (added after generation)
 
 ---
 
