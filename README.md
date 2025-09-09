@@ -1,28 +1,28 @@
-Open Docker Desktop App
+#Open Docker Desktop App
 
-Open Command Prompt
+##Open Command Prompt
 
-Setup the PostgreSQL with Docker
+#Setup the PostgreSQL with Docker
 
-a. Pull the PostgreSQL image
-docker pull postgres
-b. Create and start a PostgreSQL instance
-docker run -d -p 5432:5432 --name postgres1 -e POSTGRES_PASSWORD=pass12345 postgres
-c. Open a terminal to the container
-docker exec -it postgres1 bash
-d. Interact with PostgreSQL using psql
-psql -d postgres -U postgres
+##a. Pull the PostgreSQL image
+###docker pull postgres
+##b. Create and start a PostgreSQL instance
+###docker run -d -p 5432:5432 --name postgres1 -e POSTGRES_PASSWORD=pass12345 postgres
+##c. Open a terminal to the container
+###docker exec -it postgres1 bash
+##d. Interact with PostgreSQL using psql
+###psql -d postgres -U postgres
 
-Run the commands 
-Container is created in the Docker
+#Run the commands 
+##Container is created in the Docker
 
-Open "VS Code"
-Create the files
--->requirements.txt
-flask
-redis
+#Open "VS Code"
+#Create the files
+##-->requirements.txt
+###flask
+###redis
 
--->app.py
+##-->app.py
 import time
 import redis
 from flask import Flask
